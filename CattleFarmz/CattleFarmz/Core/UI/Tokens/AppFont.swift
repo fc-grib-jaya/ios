@@ -24,6 +24,7 @@ enum AppFont {
     /// Section or page title.
     static let title = Font.custom(Face.semibold, size: 22, relativeTo: .title2)
     static let titleBase = Font.custom(Face.regular, size: 22, relativeTo: .title2)
+    static let title3 = Font.custom(Face.bold, size: 20, relativeTo: .title3)
 
     /// Emphasised labels and buttons.
     static let headline = Font.custom(Face.semibold, size: 17, relativeTo: .headline)

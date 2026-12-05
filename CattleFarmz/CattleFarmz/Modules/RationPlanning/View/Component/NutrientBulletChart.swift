@@ -16,8 +16,8 @@ struct NutrientBulletChart: View {
                     }
                     .clipShape(Capsule())
                 Rectangle()
-                    .fill(AppColor.Text.secondary)
-                    .frame(width: AppSpacing.xxxs, height: AppSpacing.md)
+                    .fill(AppColor.Primitive.Neutral.shade400)
+                    .frame(width: AppSpacing.xxxs, height: AppSpacing.sm)
                     .offset(x: geometry.size.width * (100.0 / 150.0) - AppSpacing.xxxs / 2)
             }
             .frame(height: AppSpacing.xs)
@@ -38,9 +38,9 @@ struct NutrientBulletChart: View {
 #Preview("Skala 150 persen") {
     VStack(spacing: AppSpacing.md) {
         NutrientBulletChart(coverage: 0.95, color: AppColor.Primitive.Secondary.shade600)
-        NutrientBulletChart(coverage: 1, color: AppColor.Primitive.Primary.shade500)
-        NutrientBulletChart(coverage: 1.5, color: AppColor.Primitive.Primary.shade500)
-        NutrientBulletChart(coverage: 2, color: AppColor.Primitive.Primary.shade500)
+        NutrientBulletChart(coverage: 1, color: AppColor.Primitive.Primary.shade400)
+        NutrientBulletChart(coverage: 1.5, color: AppColor.Primitive.Primary.shade400)
+        NutrientBulletChart(coverage: 2, color: AppColor.Primitive.Primary.shade400)
         NutrientBulletChart(coverage: nil, color: AppColor.Text.secondary)
     }
     .padding(AppSpacing.md)

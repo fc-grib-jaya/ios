@@ -5,8 +5,8 @@ struct NutrientAdequacyCard: View {
 
     private var meetsMinimum: Bool { (nutrient.coverage ?? 0) >= 1 }
     private var accent: Color {
-        guard nutrient.coverage != nil else { return AppColor.Text.secondary }
-        return meetsMinimum ? AppColor.Primitive.Primary.shade500 : AppColor.Primitive.Secondary.shade600
+        guard nutrient.coverage != nil else {return AppColor.Primitive.Neutral.shade400}
+        return meetsMinimum ? AppColor.Primitive.Primary.shade400 : AppColor.Primitive.Secondary.shade600
     }
     private var status: String {
         guard nutrient.coverage != nil else { return "Data belum tersedia" }

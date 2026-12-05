@@ -22,12 +22,12 @@ struct RationAnalysisView: View {
                         }
                     }
                     NutrientReviewCard(result: result, onShowDetails: onShowDetails)
+                        .padding(.top, AppSpacing.sm)
                     if let rationVM, let onReviewRecommendation {
                         RationRecommendationsSection(result: result, viewModel: rationVM, onCompare: onReviewRecommendation)
                             .id("evaluate")
                     }
                     ReviewedFeedsCard(result: result)
-                    
                     if let onSave {
                         Button(action: onSave) {
                             Text("Simpan")

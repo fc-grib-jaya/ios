@@ -9,6 +9,7 @@ struct RationReplacementCard: View {
         VStack(alignment: .leading, spacing: AppSpacing.md) {
             Text(viewModel.selected.removedIngredient.name + " → " + viewModel.selected.addedIngredient.name)
                 .font(AppFont.title)
+                .lineLimit(3,reservesSpace: true)
             DisclosureGroup("Opsi pilihan perbaikan", isExpanded: $isExpanded) {
                 VStack(spacing: AppSpacing.sm) {
                     ForEach(viewModel.alternatives) { option in

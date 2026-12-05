@@ -9,9 +9,16 @@ struct RationChangesTable: View {
             Text("Perubahan pemberian").font(AppFont.title)
             HStack {
                 Text("Bahan")
+                    .font(AppFont.subheadlineBase)
+                    .foregroundStyle(AppColor.Primitive.Neutral.shade400)
                 Spacer()
-                Text("Saat ini").frame(width: 72, alignment: .trailing)
-                Text("Skenario").foregroundStyle(AppColor.Primitive.Secondary.shade600)
+                Text("Saat ini")
+                    .font(AppFont.subheadlineBase)
+                    .foregroundStyle(AppColor.Primitive.Neutral.shade400)
+                    .frame(width: 72, alignment: .trailing)
+                Text("Skenario")
+                    .font(AppFont.subheadline)
+                    .foregroundStyle(AppColor.Primitive.Primary.shade500)
                     .frame(width: 80, alignment: .trailing)
             }.font(AppFont.caption).foregroundStyle(AppColor.Text.secondary)
             ForEach([recommendation.removedIngredient, recommendation.addedIngredient]) { feed in
